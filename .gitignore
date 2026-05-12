@@ -1,0 +1,9 @@
+# Fichiers compilés Java
+*.class
+
+# Dossier de build IntelliJ
+out/
+.idea/
+
+# Dossier de build VS Code
+bin/
