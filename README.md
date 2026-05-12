@@ -1,4 +1,4 @@
-# Atelier 5 — Sockets TCP en Java 🔌
+# Atelier 5 — Sockets TCP en Java
 
 > Ateliers en Programmation Concurrentielle et Réseau — 2025/2026
 
