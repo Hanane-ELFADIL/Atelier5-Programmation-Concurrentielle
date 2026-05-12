@@ -41,7 +41,6 @@ Le client envoie une opération arithmétique (ex : `5 + 3`), le serveur effectu
 - Opérateurs supportés : `+`, `-`, `*`, `/`
 - Gestion de la division par zéro
 - Gestion des opérateurs non supportés
-- Accepte les formats `5 + 3`, `5+3`, `5  +  3`
 
 **Exécution :**
 ```bash
